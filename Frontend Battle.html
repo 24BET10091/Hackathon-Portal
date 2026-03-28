@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hackathon Portal</title>
+    <link rel = "stylesheet" href = "Frontend Battle.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h2>Hackathon Portal</h2>
+            <ul>
+                <li><a href = "#about">About</a></li>
+                <li><a href = "#themes">Themes</a></li>
+                <li><a href = "#timeline">Timeline</a></li>
+                <li><a href = "#faq">FAQ</a></li>
+                <li><a href = "#contact">Register</a></li>
+            </ul>
+            <button onclick="scrollToSection('register')">Join Now</button>
+        </nav>
+    </header>
+    <section class = "hero">
+        <div class = "hero-content">
+            <h1>Code. Create. Conquer.🚀</h1>
+            <p>2 days. Infinite Generative Ideas. One Platform</p>
+            <button onclick = "scrollToSection('register')">Get Started</button>"
+
+        </div>
+    </section>
+    <section id = "about">
+        <h2>What is Code Stormers?</h2>
+        <p>A Futuristic Hackathon where creativity meets technology build real world solutions and create solutions to the problems that many people face in real world</p>
+
+    </section>
+    <section id = "tracks">
+        <h2>Tracks</h2>
+        <div class = "cards">
+            <div class = "card">🤖 AI & ML</div>
+            <div class = "card">👨🏽‍💻 Web Development</div>
+            <div class = "card">📱 Mobile Apps</div>
+            <div class = "card">🌐⛓️ Blockchain</div>
+            <div class = "card">🩻 Healthcare Technology</div>
+        </div>
+    </section>
+    <section id = "timeline">
+        <h2>Event Flow Timeline</h2>
+        <div class = "cards">
+            <div class = "card">📋 Register</div>
+            <div class = "card">🏁 Start</div>
+            <div class = "card">⚠️ Problem Statement</div>
+            <div class = "card">💡 Idea</div>
+            <div class = "card">👨‍💻 Build</div>
+            <div class = "card">✅ Submit</div>
+            <div class = "card">🥇 Results</div>
+        </div>
+    </section>
+    <section id = "prizes">
+        <h2>Rewards</h2>
+        <div class = "cards">
+            <div class = "card">🏆 1st place : ₹60,000 + Internship + Google Visit</div>
+            <div class = "card">🥈 2nd place : ₹40,000 + Internship</div>
+            <div class = "card">🥉 3rd place : ₹20,000 + Goodies</div>
+        </div>
+    </section>
+
+    <section id = "faq">
+        <h2>Questions ?</h2>
+        <div class = "faq">
+            <div class = "faq-item">
+                <h3>Who can join?</h3>
+                <p>Any student or professional with an interest in technology and innovation, development can join.</p>
+            </div>
+            <div class ="faq-item">
+                <h3>Is, it free ?</h3>
+                <p>Yes, it's completely free to participate.</p>
+            </div>
+        </div>
+
+    </section>
+    <section id = "register">
+        <h2> Join Code Stormers</h2>
+        <form onsubmit = "submitForm(event)">
+            <input type = "text" placeholder="Your Name" required>
+            <input type = "email" placeholder="Email" required>
+            <input type = "text" name = "college" placeholder = "Enter your college name" required>
+            <input type="tel" name="mobile" placeholder="Enter your mobile number" required>
+           <input type="text" name="college_id" placeholder="Enter your College ID" required>
+```
+
+            <button type = "submit">Register</button>
+        </form>
+    </section>
+    <footer>
+        <p>🌩️ Code Stormers | Designed to give experience to future innovators</p>
+    </footer>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Welcome - Code Stormers</title>
+<link rel="stylesheet" href="Frontend Battle.css">
+</head>
+<body>
+
+<section class="success-page">
+    <div class="success-box">
+        <h1>🎉 You're Registered!</h1>
+        <p>Welcome to Code Stormers. Get ready to build something amazing.</p>
+
+        <div class="success-cards">
+            <div class="success-card">🧠 Think Big Ideas</div>
+            <div class="success-card">⚡ Build Fast</div>
+            <div class="success-card">🏆 Win Rewards</div>
+        </div>
+
+        <button onclick="goHome()">Back to Home</button>
+    </div>
+</section>
+
+<script>
+function goHome() {
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>
+<section id="tracks">
+    <h2>Tracks</h2>
+    <p>
+        Explore multiple domains where your ideas can turn into real solutions.
+        Whether it’s building intelligent AI systems, scalable web apps, impactful healthcare tools,
+        or next-gen blockchain solutions, every track is designed to challenge your thinking and creativity.
+    </p>
+    <div class="cards">
+        <div class="card">🤖 AI & ML</div>
+        <div class="card">👨🏽‍💻 Web Development</div>
+        <div class="card">📱 Mobile Apps</div>
+        <div class="card">🌐⛓️ Blockchain</div>
+        <div class="card">🩻 Healthcare Technology</div>
+    </div>
+</section>
+
+<section id="timeline">
+    <h2>Event Flow Timeline</h2>
+    <p>
+        The journey begins with registration, followed by the announcement of problem statements.
+        Participants brainstorm ideas, develop working solutions within limited time,
+        and finally submit their projects for evaluation before winners are announced.
+    </p>
+    <div class="cards">
+        <div class="card">📋 Register</div>
+        <div class="card">🏁 Start</div>
+        <div class="card">⚠️ Problem Statement</div>
+        <div class="card">💡 Idea</div>
+        <div class="card">👨‍💻 Build</div>
+        <div class="card">✅ Submit</div>
+        <div class="card">🥇 Results</div>
+    </div>
+</section>
+
+<section id="prizes">
+    <h2>Rewards</h2>
+    <p>
+        Top performers will be rewarded with cash prizes, internship opportunities,
+        and exclusive industry exposure. This is your chance to showcase your skills,
+        gain recognition, and step into the world of real innovation.
+    </p>
+    <div class="cards">
+        <div class="card">🏆 1st place : ₹60,000 + Internship + Google Visit</div>
+        <div class="card">🥈 2nd place : ₹40,000 + Internship</div>
+        <div class="card">🥉 3rd place : ₹20,000 + Goodies</div>
+    </div>
+</section>
+    <script src = "Fro5ntend Battle.js"></script>
+    
+</body>
+</html>
